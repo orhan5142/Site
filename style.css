@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #1a4247;
+}
+
+.main-bg {
+    background-image: url('./image/background.jpg');
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 100px;
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo-box img {
+    height: 35px;
+}
+
+.menu-list {
+    display: flex;
+    gap: 35px;
+    scale: 0.8;
+}
+
+.menu-list a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.menu-list a i {
+    font-size: 12px;
+}
+
+.contact-box {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    scale: 0.6;
+}
+
+.phone-number {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.user-icon {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+
+.add-btn {
+    border: 1px solid #ffffff;
+    border-radius: 30px;
+    padding: 12px 25px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.center-text {
+    padding-top: 15vh;
+    padding-left: 100px;
+    max-width: 800px;
+    scale: 0.6;
+}
+
+.title {
+    color: #ffffff;
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.title span {
+    color: #e5c468;
+}
+
+.sub-title {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.link {
+    color: #e5c468;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bottom-box {
+    background-color: #e5c468;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 600px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+    gap: 70px;
+    border-top-right-radius: 20px;
+}
+
+.stat-number {
+    color: #000000;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    scale: 0.6;
+}
+
+.stat-text {
+    color: #000000;
+    font-size: 14px;
+    scale: 0.6;
+}
